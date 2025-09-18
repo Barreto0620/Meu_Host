@@ -15,8 +15,7 @@ export const Cabecalho: React.FC<CabecalhoProps> = ({ carregando, aoRecarregar }
           <div className="flex items-center">
             <Server className="w-8 h-8 text-blue-600 mr-3" />
             <div>
-              <h1 className="text-xl font-bold text-gray-900">Gerenciador de Hostnames</h1>
-              <p className="text-xs text-gray-500">Sistema de Gestão de Ativos Corporativos</p>
+              <h1 className="text-xl font-bold text-gray-900">Meu Host</h1>
             </div>
           </div>
           

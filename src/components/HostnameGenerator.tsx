@@ -70,7 +70,7 @@ export const GeradorHostname: React.FC<GeradorHostnameProps> = ({
       <div className="text-center mb-8">
         <Zap className="w-12 h-12 text-blue-600 mx-auto mb-4" />
         <h2 className="text-2xl font-bold text-gray-800 mb-2">Gerar Novo Hostname</h2>
-        <p className="text-gray-600">Selecione um setor para gerar o próximo hostname disponível</p>
+        <p className="text-gray-600">Selecione o equipamento para gerar o próximo hostname disponível</p>
       </div>
 
       <div className="mb-8">
@@ -81,9 +81,6 @@ export const GeradorHostname: React.FC<GeradorHostnameProps> = ({
       </div>
 
       <div className="mb-8">
-        <label className="block text-sm font-medium text-gray-700 mb-4">
-          Selecionar Setor
-        </label>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {setores.map((setor) => {
             const Icon = setor.icon;
