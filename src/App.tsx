@@ -96,7 +96,7 @@ function App() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
               <motion.div
                 className="lg:col-span-1 bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 transition hover:shadow-xl hover:scale-105"
                 initial={{ opacity: 0, y: 20 }}
@@ -110,7 +110,7 @@ function App() {
               </motion.div>
 
               <motion.div
-                className="lg:col-span-2 bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 transition hover:shadow-xl hover:scale-105"
+                className="lg:col-span-2 transition hover:shadow-xl hover:scale-105"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
@@ -126,7 +126,7 @@ function App() {
             <AnimatePresence>
               <motion.div
                 key={estatisticasResumo.total ?? 'summary'}
-                className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 transition hover:shadow-xl hover:scale-105"
+                className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 transition hover:shadow-xl hover:scale-105 mt-8"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -20 }}
